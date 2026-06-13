@@ -1,0 +1,12 @@
+fastapi[standard]
+sqlalchemy
+pytest
+pymongo
+pymysql
+pydantic
+python-dotenv
+paho-mqtt 
+scikit-learn 
+pandas
+numpy
+python-jose
